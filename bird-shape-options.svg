@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3D72B9"/>
+      <stop offset="1" stop-color="#173D78"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feFlood flood-color="#A0CFFF" flood-opacity="0.68"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feFlood flood-color="#A0CFFF" flood-opacity="0.58"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="640" fill="url(#bg)"/>
+  <text x="450" y="58" text-anchor="middle" fill="#F2F8FF" font-family="Arial, sans-serif" font-size="28" font-weight="600">飞鸟造型方案</text>
+  <text x="450" y="88" text-anchor="middle" fill="#C8DDF5" font-family="Arial, sans-serif" font-size="15">所有鸟头均朝右；最终会按随机尺寸缩放</text>
+
+  <g transform="translate(24 118)">
+    <rect width="268" height="466" rx="20" fill="#17447E" fill-opacity="0.48" stroke="#B6D9FF" stroke-opacity="0.22"/>
+    <circle cx="134" cy="184" r="92" fill="#A0CFFF" opacity="0.07"/>
+    <!-- A：上下翼不完全对称，圆润翼缘与短燕尾避免机械感。 -->
+    <path transform="translate(134 184) scale(1.16)" filter="url(#glow)" fill="#D2E9FF"
+      d="M72,0
+         C61,-9 48,-12 34,-9
+         C14,-28 -13,-52 -48,-64
+         C-42,-39 -31,-19 -18,-7
+         C-31,-7 -43,-5 -52,-1
+         L-74,-17 L-57,0 L-75,18
+         C-44,10 -31,9 -17,7
+         C-29,21 -38,40 -43,58
+         C-12,47 14,25 35,10
+         C49,13 62,9 72,0 Z"/>
+    <text x="134" y="320" text-anchor="middle" fill="#F5FAFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">A · 海燕</text>
+    <text x="134" y="350" text-anchor="middle" fill="#C9DFF6" font-family="Arial, sans-serif" font-size="14">柔和、轻盈、辨识度高</text>
+    <g transform="translate(64 398)" fill="#D2E9FF" filter="url(#softGlow)">
+      <path transform="scale(.34)" d="M72,0 C61,-9 48,-12 34,-9 C14,-28 -13,-52 -48,-64 C-42,-39 -31,-19 -18,-7 C-31,-7 -43,-5 -52,-1 L-74,-17 L-57,0 L-75,18 C-44,10 -31,9 -17,7 C-29,21 -38,40 -43,58 C-12,47 14,25 35,10 C49,13 62,9 72,0 Z"/>
+      <path transform="translate(70 0) scale(.5)" d="M72,0 C61,-9 48,-12 34,-9 C14,-28 -13,-52 -48,-64 C-42,-39 -31,-19 -18,-7 C-31,-7 -43,-5 -52,-1 L-74,-17 L-57,0 L-75,18 C-44,10 -31,9 -17,7 C-29,21 -38,40 -43,58 C-12,47 14,25 35,10 C49,13 62,9 72,0 Z"/>
+      <path transform="translate(155 0) scale(.26)" d="M72,0 C61,-9 48,-12 34,-9 C14,-28 -13,-52 -48,-64 C-42,-39 -31,-19 -18,-7 C-31,-7 -43,-5 -52,-1 L-74,-17 L-57,0 L-75,18 C-44,10 -31,9 -17,7 C-29,21 -38,40 -43,58 C-12,47 14,25 35,10 C49,13 62,9 72,0 Z"/>
+    </g>
+  </g>
+
+  <g transform="translate(316 118)">
+    <rect width="268" height="466" rx="20" fill="#17447E" fill-opacity="0.48" stroke="#B6D9FF" stroke-opacity="0.22"/>
+    <circle cx="134" cy="184" r="92" fill="#A0CFFF" opacity="0.07"/>
+    <!-- B：一翼扬起、一翼掠下，接近参考图中的自然振翅瞬间。 -->
+    <path transform="translate(134 184) scale(1.05)" filter="url(#glow)" fill="#D2E9FF"
+      d="M74,0
+         C62,-10 48,-13 33,-9
+         C17,-20 2,-42 -5,-70
+         C-17,-59 -20,-35 -13,-13
+         C-27,-18 -43,-19 -59,-13
+         L-76,-1 L-55,1 L-72,17
+         C-43,14 -27,11 -12,8
+         C-20,26 -18,50 -6,70
+         C2,43 17,21 34,10
+         C49,13 63,9 74,0 Z"/>
+    <text x="134" y="320" text-anchor="middle" fill="#F5FAFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">B · 振翅</text>
+    <text x="134" y="350" text-anchor="middle" fill="#C9DFF6" font-family="Arial, sans-serif" font-size="14">姿态自然、动感最强</text>
+    <g transform="translate(64 398)" fill="#D2E9FF" filter="url(#softGlow)">
+      <path transform="scale(.34)" d="M74,0 C62,-10 48,-13 33,-9 C17,-20 2,-42 -5,-70 C-17,-59 -20,-35 -13,-13 C-27,-18 -43,-19 -59,-13 L-76,-1 L-55,1 L-72,17 C-43,14 -27,11 -12,8 C-20,26 -18,50 -6,70 C2,43 17,21 34,10 C49,13 63,9 74,0 Z"/>
+      <path transform="translate(70 0) scale(.5)" d="M74,0 C62,-10 48,-13 33,-9 C17,-20 2,-42 -5,-70 C-17,-59 -20,-35 -13,-13 C-27,-18 -43,-19 -59,-13 L-76,-1 L-55,1 L-72,17 C-43,14 -27,11 -12,8 C-20,26 -18,50 -6,70 C2,43 17,21 34,10 C49,13 63,9 74,0 Z"/>
+      <path transform="translate(155 0) scale(.26)" d="M74,0 C62,-10 48,-13 33,-9 C17,-20 2,-42 -5,-70 C-17,-59 -20,-35 -13,-13 C-27,-18 -43,-19 -59,-13 L-76,-1 L-55,1 L-72,17 C-43,14 -27,11 -12,8 C-20,26 -18,50 -6,70 C2,43 17,21 34,10 C49,13 63,9 74,0 Z"/>
+    </g>
+  </g>
+
+  <g transform="translate(608 118)">
+    <rect width="268" height="466" rx="20" fill="#17447E" fill-opacity="0.48" stroke="#B6D9FF" stroke-opacity="0.22"/>
+    <circle cx="134" cy="184" r="92" fill="#A0CFFF" opacity="0.07"/>
+    <!-- C：弯月翼与深分叉长尾，更纤细、更装饰化。 -->
+    <path transform="translate(134 184) scale(1.13)" filter="url(#glow)" fill="#D2E9FF"
+      d="M76,0
+         C62,-11 48,-13 32,-9
+         C9,-31 -20,-48 -55,-50
+         C-39,-38 -27,-23 -19,-8
+         L-69,-25 L-48,0 L-72,27 L-18,8
+         C-27,25 -40,40 -57,52
+         C-21,49 9,29 33,10
+         C49,13 63,10 76,0 Z"/>
+    <text x="134" y="320" text-anchor="middle" fill="#F5FAFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">C · 燕子</text>
+    <text x="134" y="350" text-anchor="middle" fill="#C9DFF6" font-family="Arial, sans-serif" font-size="14">纤细、诗意、尾羽突出</text>
+    <g transform="translate(64 398)" fill="#D2E9FF" filter="url(#softGlow)">
+      <path transform="scale(.34)" d="M76,0 C62,-11 48,-13 32,-9 C9,-31 -20,-48 -55,-50 C-39,-38 -27,-23 -19,-8 L-69,-25 L-48,0 L-72,27 L-18,8 C-27,25 -40,40 -57,52 C-21,49 9,29 33,10 C49,13 63,10 76,0 Z"/>
+      <path transform="translate(70 0) scale(.5)" d="M76,0 C62,-11 48,-13 32,-9 C9,-31 -20,-48 -55,-50 C-39,-38 -27,-23 -19,-8 L-69,-25 L-48,0 L-72,27 L-18,8 C-27,25 -40,40 -57,52 C-21,49 9,29 33,10 C49,13 63,10 76,0 Z"/>
+      <path transform="translate(155 0) scale(.26)" d="M76,0 C62,-11 48,-13 32,-9 C9,-31 -20,-48 -55,-50 C-39,-38 -27,-23 -19,-8 L-69,-25 L-48,0 L-72,27 L-18,8 C-27,25 -40,40 -57,52 C-21,49 9,29 33,10 C49,13 63,10 76,0 Z"/>
+    </g>
+  </g>
+</svg>

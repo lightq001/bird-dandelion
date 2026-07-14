@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <defs>
+    <radialGradient id="sky" cx="42%" cy="38%" r="76%">
+      <stop offset="0" stop-color="#4078C1"/>
+      <stop offset="1" stop-color="#173F7B"/>
+    </radialGradient>
+    <filter id="glowLarge" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feFlood flood-color="#A0CFFF" flood-opacity="0.7"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSmall" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-color="#A0CFFF" flood-opacity="0.55"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="bird" d="M4.8,0
+      C4,-0.78 1.6,-0.68 0.72,-0.68
+      C-1,-1.65 -3.1,-7.55 -3.55,-7.55
+      C-1.8,-5.8 0.35,-3 0.65,-2
+      L-1.9,-0.48 -4.35,-1.18 -3.05,0 -4.35,1.18 -1.9,0.48
+      L0.75,1.85 C0.5,2.7 -1.2,5.2 -2.55,6.85
+      C-2.45,6.85 -0.65,1.5 0.72,0.68
+      C1.6,0.68 4,0.78 4.8,0 Z"/>
+  </defs>
+
+  <rect width="900" height="700" fill="url(#sky)"/>
+  <g fill="#FFFFFF" opacity="0.22">
+    <circle cx="72" cy="88" r="1.2"/><circle cx="147" cy="153" r="0.9"/><circle cx="821" cy="94" r="1.1"/>
+    <circle cx="748" cy="204" r="0.8"/><circle cx="98" cy="577" r="1"/><circle cx="798" cy="598" r="1.3"/>
+    <circle cx="253" cy="79" r="0.7"/><circle cx="657" cy="118" r="0.9"/><circle cx="593" cy="624" r="0.7"/>
+  </g>
+
+  <text x="450" y="62" text-anchor="middle" fill="#F4F9FF" font-family="Arial, sans-serif" font-size="30" font-weight="700">C · 宽翼仙燕</text>
+  <text x="450" y="94" text-anchor="middle" fill="#C9DFF6" font-family="Arial, sans-serif" font-size="15">弯月宽翼 · 锐利羽片 · 深分叉燕尾</text>
+
+  <g transform="translate(435 318) rotate(-12) scale(24)" fill="#D2E9FF" filter="url(#glowLarge)">
+    <use href="#bird"/>
+    <path d="M0.35,-0.68 C-1,-1.65 -3.1,-7.55 -2.6,-6.35" fill="none" stroke="#F4FAFF" stroke-opacity="0.5" stroke-width="0.42"/>
+    <path d="M0.35,0.68 C-0.65,1.5 -2.45,6.85 -1.85,5.75" fill="none" stroke="#F4FAFF" stroke-opacity="0.5" stroke-width="0.42"/>
+  </g>
+
+  <g fill="#D2E9FF" filter="url(#glowSmall)">
+    <g transform="translate(165 570) rotate(-32) scale(3.2)"><use href="#bird"/></g>
+    <g transform="translate(292 548) rotate(-18) scale(5.1)" opacity="0.92"><use href="#bird"/></g>
+    <g transform="translate(450 572) rotate(-42) scale(2.4)" opacity="0.62"><use href="#bird"/></g>
+    <g transform="translate(577 545) rotate(-24) scale(4.2)" opacity="0.82"><use href="#bird"/></g>
+    <g transform="translate(728 575) rotate(-38) scale(2.8)" opacity="0.7"><use href="#bird"/></g>
+  </g>
+  <text x="450" y="658" text-anchor="middle" fill="#B9D4F0" font-family="Arial, sans-serif" font-size="14">下方为鸟群中的随机尺寸效果</text>
+</svg>
